@@ -1,0 +1,101 @@
+Product Title,Company,Subspecialty,Diseases,Staining,Stain subtype,Specimen Type,Main Task,Modality,Pricing Model,Deployment Model,CE Class Distribution,CE-IVD Pathway,Vendor confirmed,EUDAMED verified
+AetherAI Hema,AetherAI,Hematopathology,Multiple,Romanowsky,Wright Giemsa,Unknown,"Classification, Detection",Cytopathology,,,General IVD,IVDD,,yes
+MembraneQuant,3DHistech,Breast pathology,Breast cancer,IHC,HER2,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,
+AetherAI LN,AetherAI,Gastrointestinal pathology,Gastric cancer,H&E,,Unknown,Detection,Histopathology,,,General IVD,IVDD,,
+NuclearQuant,3DHistech,Breast pathology,Breast cancer,IHC,"ER, PR",Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,
+"AetherAI IHC Quantification - Breast (Ki67, ER, PR)",AetherAI,Breast pathology,Breast cancer,IHC,"KI-67, ER, PR",Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,
+Aiforia® Breast Cancer ER,Aiforia Technologies Plc,Breast pathology,Breast cancer,IHC,ER,Unknown,Scoring (IHC quantification),Histopathology,,"Hybrid, Cloud-based",General IVD,IVDD,yes,yes
+Aiforia® Breast Cancer Grading,Aiforia Technologies Plc,Breast pathology,Breast cancer,H&E,,Unknown,"Detection, Grading",Histopathology,,"Hybrid, Cloud-based",Class C,IVDR,yes,yes
+Aiforia® Breast Cancer HER2,Aiforia Technologies Plc,Breast pathology,Breast cancer,IHC,HER2,Unknown,Scoring (IHC quantification),Histopathology,,"Hybrid, Cloud-based",Class C,IVDR,yes,yes
+Aiforia® Gastric Cancer,Aiforia Technologies Plc,Gastrointestinal pathology,Gastric cancer,H&E,,Unknown,"Detection, Segmentation",Histopathology,,"Hybrid, Cloud-based",Class C,IVDR,,yes
+Aiforia® Lung Cancer PD-L1,Aiforia Technologies Plc,Pulmonary pathology,Lung cancer,IHC,PD-L1,Unknown,Scoring (IHC quantification),Histopathology,,"Hybrid, Cloud-based",General IVD,IVDD,yes,yes
+Aiforia® Lymph Node Metastasis,Aiforia Technologies Plc,Multiple,"Breast cancer, Colorectal cancer, Skin cancer",H&E,,Biopsy(ies),"Detection, Quantification",Histopathology,,"Hybrid, Cloud-based",Class C,IVDR,yes,yes
+Aiforia® Prostate Cancer Biopsy,Aiforia Technologies Plc,Uropathology,Prostate cancer,H&E,,Biopsy(ies),"Detection, Grading",Histopathology,,"Hybrid, Cloud-based",Class C,IVDR,yes,yes
+Aiforia® Prostate Cancer G4 Cribriform,Aiforia Technologies Plc,Uropathology,Prostate cancer,H&E,,Biopsy(ies),Detection,Histopathology,,"Hybrid, Cloud-based",Class C,IVDR,yes,yes
+Aiforia® Prostate Cancer PNI,Aiforia Technologies Plc,Uropathology,Prostate cancer,H&E,,Unknown,Detection,Histopathology,,"Hybrid, Cloud-based",Class C,IVDR,yes,yes
+Aiforia® Breast Cancer Ki67,Aiforia Technologies Plc,Breast pathology,Breast cancer,IHC,KI-67,Biopsy(ies),Scoring (IHC quantification),Histopathology,,"Hybrid, Cloud-based",General IVD,IVDD,yes,yes
+Aiforia® Breast Cancer PR,Aiforia Technologies Plc,Breast pathology,Breast cancer,IHC,PR,Unknown,Scoring (IHC quantification),Histopathology,,"Hybrid, Cloud-based",General IVD,IVDD,yes,yes
+ArteraAI Prostate Biopsy Assay,ArteraAI,Uropathology,Prostate cancer,H&E,,Biopsy(ies),Prognosis (Risk stratification),Histopathology,Pay-per-use,,Class C,IVDR,,
+Aiosyn Mitosis: Mitotic figure counting,Aiosyn,Breast pathology,Breast cancer,H&E,,Unknown,"Detection, Quantification",Histopathology,,,Class C,IVDR,yes,
+ArteraAI Breast Cancer Test,ArteraAI,Breast pathology,Breast cancer,H&E,,Biopsy(ies),Prognosis (Risk stratification),Histopathology,Pay-per-use,,Class C,IVDR,,
+Automated Ki-67 Proliferation Index (IHC) - Various Cancer Types,WSK Medical,Multiple,Cancer (Type unknown),IHC,KI-67,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,
+CellaVision® Advanced RBC Application,CellaVision,Hematopathology,Hematologic disorders,Romanowsky,"May Grünwald Giemsa, RAL MCDh, Wright, Wright Giemsa",Smear(s),"Classification, Detection",Cytopathology,,,Class A,IVDR,,yes
+CellaVision® Body Fluid Application,CellaVision,Hematopathology,Hematologic disorders,Romanowsky,"May Grünwald Giemsa, Wright, Wright Giemsa",Smear(s),"Classification, Detection",Cytopathology,,,Class A,IVDR,,yes
+CellaVision® Bone Marrow Aspirate Application,CellaVision,Hematopathology,Hematopoietic disorders,Romanowsky,"May Grünwald Giemsa, Wright, Wright Giemsa",Smear(s),"Classification, Detection",Cytopathology,,,Class C,IVDR,,yes
+CellaVision® Peripheral Blood Application,CellaVision,Hematopathology,Hematologic disorders,Romanowsky,"May Grünwald Giemsa, RAL MCDh, Wright, Wright Giemsa",Smear(s),"Classification, Detection",Cytopathology,,,Class A,IVDR,,
+CS-BC-ER Algorithm by NucleIQ®,Cells IA,Breast pathology,Breast cancer,IHC,ER,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,yes
+Cleo Skin,Primaa,Dermatopathology,Skin cancer,H&E,,Unknown,"Classification, Detection",Histopathology,,,Class C,IVDR,,
+CS-Bacter Algorithm by NucleIQ®,Cells IA,Gastrointestinal pathology,Helicobacter pylori bacteria,Warthin-Starry,,Unknown,Detection,Histopathology,,,General IVD,IVDD,,yes
+CS-BC-HER2 Algorithm by NucleIQ®,Cells IA,Breast pathology,Breast cancer,IHC,HER2,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,yes
+CS-BC-Ki67 Algorithm by NucleIQ®,Cells IA,Breast pathology,Breast cancer,IHC,KI-67,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,yes
+CS-BC-PR Algorithm by NucleIQ®,Cells IA,Breast pathology,Breast cancer,IHC,PR,Unknown,"Detection, Scoring (IHC quantification)",Histopathology,,,General IVD,IVDD,,yes
+Ibex Breast,IBEX,Breast pathology,Breast cancer,H&E,,"Biopsy(ies), Excision(s)","Detection, Grading, Triage",Histopathology,,,General IVD,IVDD,,
+CS-Caprost Algorithm by NucleIQ®,Cells IA,Uropathology,Prostate cancer,H&E,,Unknown,Detection,Histopathology,,,General IVD,IVDD,,yes
+CS-Colon Algorithm by NucleIQ®,Cells IA,Gastrointestinal pathology,Colorectal cancer,H&E,,Unknown,"Classification, Detection",Histopathology,,,General IVD,IVDD,,yes
+CS-Deferens Algorithm by NucleIQ®,Cells IA,Uropathology,Unknown,H&E,,Unknown,Detection,Histopathology,,,General IVD,IVDD,,yes
+CS-DERMAI Algorithm by NucleIQ®,Cells IA,Dermatopathology,Skin cancer,H&E,,Unknown,Detection,Histopathology,,,General IVD,IVDD,,yes
+CS-EOS Algorithm by NucleIQ®,Cells IA,Gastrointestinal pathology,Eosinophilic esophagitis,H&E,,Unknown,"Detection, Quantification",Histopathology,,,General IVD,IVDD,,yes
+CS-META Algorithm by NucleIQ®,Cells IA,Gastrointestinal pathology,Oesophageal metaplasia,H&E,,Unknown,Detection,Histopathology,,,General IVD,IVDD,,yes
+CS-MITOMELANOMA Algorithm by NucleIQ®,Cells IA,Dermatopathology,Skin cancer,H&E,,Unknown,"Detection, Quantification",Histopathology,,,General IVD,IVDD,,yes
+CS-PDL1 Algorithm by NucleIQ®,Cells IA,Pulmonary pathology,Lung cancer,IHC,PD-L1,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,yes
+CS-PHH3 Algorithm by NucleIQ®,Cells IA,Gastrointestinal pathology,Gastric cancer,"H&E, IHC",PHH3,Unknown,Detection,Histopathology,,,General IVD,IVDD,,yes
+CytoProcessor®,Datexim,Gynecologic cytopathology,Cervical cancer,Pap,,Liquid based cytology,Detection,Cytopathology,Pay-per-use,"Locally virtualized, Cloud-based",General IVD,IVDD,yes,yes
+DeepDx Prostate,Deep Bio,Uropathology,Prostate cancer,H&E,,Biopsy(ies),"Detection, Grading",Histopathology,,"On-premise, Cloud-based",General IVD,IVDD,,yes
+DeepPath LYDIA,DeepPath™,Multiple,"Skin cancer, Breast cancer, Colorectal cancer, Lung cancer",H&E,,Unknown,"Detection, Segmentation",Histopathology,"One-time license fee, Pay-per-use","On-premise, Cloud-based",General IVD,IVDD,,
+EIDOS,Ellogon.AI,Multiple,Cancer (Type unknown),Unknown,,Unknown,Prognosis (Risk stratification),Histopathology,,Cloud-based,General IVD,IVDD,,
+Ibex Breast HER2,IBEX,Breast pathology,Breast cancer,IHC,HER2,"Biopsy(ies), Excision(s)",Scoring (IHC quantification),Histopathology,,,Class C,IVDR,,
+Mindpeak Breast ER/PR,Mindpeak GmbH,Breast pathology,Breast cancer,IHC,"ER, PR",Unknown,Scoring (IHC quantification),Histopathology,,"Hybrid,Locally on dedicated hardware, Locally virtualized, Cloud-based",General IVD,IVDD,yes,yes
+Full-Field Bone Marrow Aspirate Application,Scopio Labs,Hematopathology,Hematopoietic disorders,Romanowsky,,Smear(s),"Classification, Detection",Cytopathology,,,Class B,IVDR,,yes
+Full-Field Peripheral Blood Smear Application,Scopio Labs,Hematopathology,Hematologic disorders,Romanowsky,,Smear(s),"Classification, Detection",Cytopathology,,,Class B,IVDR,,yes
+Genius Cervical AI,HOLOGIC,Gynecologic cytopathology,"Cervical cancer, Infectious diseases",Pap,,Liquid based cytology,Detection,Cytopathology,,,General IVD,IVDD,,
+HALO Prostate AI,Indica Labs,Uropathology,Prostate cancer,H&E,,Biopsy(ies),"Detection, Grading",Histopathology,,On-premise,General IVD,IVDD,,
+Mindpeak Breast HER2 RoI,Mindpeak GmbH,Breast pathology,Breast cancer,IHC,HER2,Unknown,Scoring (IHC quantification),Histopathology,"Pay-per-use, One-time license fee, Subscription","Hybrid,Locally on dedicated hardware, Locally virtualized, Cloud-based",General IVD,IVDD,yes,yes
+Mindpeak Breast Ki-67 4R,Mindpeak GmbH,Breast pathology,Breast cancer,IHC,KI-67,Unknown,Scoring (IHC quantification),Histopathology,"Pay-per-use, One-time license fee, Subscription","Hybrid,Locally on dedicated hardware, Locally virtualized, Cloud-based",General IVD,IVDD,yes,yes
+Histotype Px Colorectal,DoMore Diagnostics,Gastrointestinal pathology,Colorectal cancer,H&E,,Unknown,Prognosis (Risk stratification),Histopathology,Pay-per-use,"Hybrid, Cloud-based",General IVD,IVDD,yes,
+Mindpeak Breast Ki-67 HS,Mindpeak GmbH,Breast pathology,Breast cancer,IHC,KI-67,Unknown,Scoring (IHC quantification),Histopathology,"Pay-per-use, One-time license fee, Subscription","Locally on dedicated hardware, Locally virtualized, Cloud-based",General IVD,IVDD,yes,yes
+Mindpeak Breast Ki-67 RoI,Mindpeak GmbH,Breast pathology,Breast cancer,IHC,KI-67,Unknown,Scoring (IHC quantification),Histopathology,"Pay-per-use, One-time license fee, Subscription","Locally on dedicated hardware, Locally virtualized, Cloud-based",General IVD,IVDD,yes,yes
+Owkin RlapsRisk BC,Owkin Inc.,Breast pathology,Breast cancer,"H&E, HES",,Unknown,Prognosis (Risk stratification),Histopathology,,,General IVD,IVDD,,
+Ibex Gastric,IBEX,Gastrointestinal pathology,Gastric cancer,H&E,,Biopsy(ies),"Detection, Grading, Triage",Histopathology,,,General IVD,IVDD,,
+Ibex Prostate,IBEX,Uropathology,Prostate cancer,H&E,,Biopsy(ies),"Detection, Grading, Quantification, Triage",Histopathology,,,General IVD,IVDD,,
+INIFY Prostate,Inify Laboratories AB,Uropathology,Prostate cancer,H&E,,Biopsy(ies),"Detection, Segmentation",Histopathology,,External service,General IVD,IVDD,,
+Paige Breast Detect & Neoplasm,Paige,Breast pathology,Breast cancer,H&E,,"Biopsy(ies), Excision(s)",Detection,Histopathology,,,General IVD,IVDD,,
+Paige Breast Lymph Node,Paige,Breast pathology,Breast cancer,H&E,,Unknown,Detection,Histopathology,,,General IVD,IVDD,,
+Paige Breast Mitosis,Paige,Breast pathology,Breast cancer,H&E,,Unknown,"Detection, Quantification",Histopathology,,,General IVD,IVDD,,
+Lunit SCOPE PD-L1,Lunit,Pulmonary pathology,Lung cancer,IHC,PD-L1,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,
+Paige HER2Complete,Paige,Breast pathology,Breast cancer,H&E,,Unknown,"Biomarker identification, Scoring (IHC quantification)",Histopathology,,,General IVD,IVDD,,
+Metastasis Detection APP,Visiopharm,Multiple,"Breast cancer, Colorectal cancer",H&E,,Resection(s),"Detection, Quantification",Histopathology,Subscription,"Hybrid,Locally on dedicated hardware, Locally virtualized, Cloud-based",Class C,IVDR,yes,
+PANProfiler Breast,Panakeia Technologies,Breast pathology,Breast cancer,H&E,,Unknown,"Biomarker identification, Scoring (IHC quantification)",Histopathology,,,General IVD,IVDD,,
+Cleo Breast,Primaa,Breast pathology,Breast cancer,H&E,,"Biopsy(ies), Excision(s)","Detection, Quantification, Triage",Histopathology,Subscription,"Hybrid, Locally virtualized, Cloud-based",Class C,IVDR,yes,
+"uPath HER2 (4B5) image analysis, Breast",Roche,Breast pathology,Breast cancer,IHC,HER2,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,
+"uPath HER2 Dual ISH image analysis, Breast",Roche,Breast pathology,Breast cancer,CISH,,Unknown,Quantification,Histopathology,,,General IVD,IVDD,,
+Stratipath Breast,Stratipath,Breast pathology,Breast cancer,H&E,,Unknown,Prognosis (Risk stratification),Histopathology,Subscription,Cloud-based,General IVD,IVDD,yes,yes
+Mindpeak Lung (NSCLC) PD-L1 (SP263) RoIcha,Mindpeak GmbH,Pulmonary pathology,Lung cancer,IHC,PD-L1,Unknown,Scoring (IHC quantification),Histopathology,"Pay-per-use, One-time license fee, Subscription","Locally on dedicated hardware, Locally virtualized, Cloud-based",General IVD,IVDD,yes,yes
+Morphogo,"Morphogo (Hangzhou Zhiwei Information Technology Co., Ltd.)",Hematopathology,Hematopoietic disorders,Romanowsky,Wright Giemsa,Smear(s),"Classification, Detection",Cytopathology,,,Class A,IVDR,,yes
+Virasoft ER Nuclear Analysis,Virasoft,Breast pathology,Breast cancer,IHC,ER,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,
+OncoProg,Oxford Cancer Biomarkers,Gastrointestinal pathology,Colorectal cancer,H&E,,Unknown,Prognosis (Risk stratification),Histopathology,,,General IVD,IVDD,,yes
+Owkin MSIntuit® CRC,Owkin Inc.,Gastrointestinal pathology,Colorectal cancer,H&E,,Unknown,Biomarker identification,Histopathology,,,Class C,IVDR,,
+Virasoft HER2 Nuclear Analysis,Virasoft,Breast pathology,Breast cancer,IHC,HER2,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,
+Virasoft KI-67 Nuclear Analysis,Virasoft,Breast pathology,Breast cancer,IHC,KI-67,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,
+Virasoft PR Nuclear Analysis,Virasoft,Breast pathology,Breast cancer,IHC,PR,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,
+"ER APP, Breast Cancer",Visiopharm,Breast pathology,Breast cancer,IHC,ER,"Biopsy(ies), Resection(s)",Scoring (IHC quantification),Histopathology,Subscription,"Hybrid,Locally on dedicated hardware, Locally virtualized, Cloud-based",Class C,IVDR,yes,
+Paige Colon Detect,Paige,Gastrointestinal pathology,Colorectal cancer,H&E,,Unknown,Detection,Histopathology,,,General IVD,IVDD,,
+"HER2 APP, Breast Cancer",Visiopharm,Breast pathology,Breast cancer,IHC,HER2,Unknown,Scoring (IHC quantification),Histopathology,,,Class C,IVDR,,
+Paige Prostate Biomarker Panel,Paige,Uropathology,Prostate cancer,H&E,,"Biopsy(ies), Resection(s)","Biomarker identification, Detection",Histopathology,,,General IVD,IVDD,,
+Paige Prostate Detect,Paige,Uropathology,Prostate cancer,H&E,,Biopsy(ies),Detection,Histopathology,Subscription,,General IVD,IVDD,yes,
+Paige Prostate Grade & Quantify,Paige,Uropathology,Prostate cancer,H&E,,Biopsy(ies),"Grading, Quantification",Histopathology,Subscription,,General IVD,IVDD,yes,
+Paige Prostate Perineural Invasion,Paige,Uropathology,Prostate cancer,H&E,,Biopsy(ies),Detection,Histopathology,Subscription,,General IVD,IVDD,yes,
+Hot Spot (KI-67),Visiopharm,Breast pathology,Breast cancer,IHC,KI-67,Unknown,Scoring (IHC quantification),Histopathology,Subscription,,Class C,IVDR,,
+Invasive Tumor Detection APP,Visiopharm,Breast pathology,Breast cancer,IHC,"p63, CK",Unknown,"Detection, Segmentation",Histopathology,Subscription,,Class C,IVDR,,
+"PD-L1 APP, NSCLC",Visiopharm,Pulmonary pathology,Lung cancer,IHC,PD-L1,"Biopsy(ies), Resection(s)",Scoring (IHC quantification),Histopathology,Subscription,"Hybrid,Locally on dedicated hardware, Locally virtualized, Cloud-based",Class C,IVDR,yes,
+"Ki-67 APP, Breast Cancer",Visiopharm,Breast pathology,Breast cancer,IHC,KI-67,"Biopsy(ies), Resection(s)",Scoring (IHC quantification),Histopathology,Subscription,"Hybrid,Locally on dedicated hardware, Locally virtualized, Cloud-based",Class C,IVDR,yes,
+"PCK VDS, Tumor Detection",Visiopharm,Breast pathology,Breast cancer,IHC,PCK,Unknown,"Detection, Scoring (IHC quantification), Segmentation",Histopathology,Subscription,,Class C,IVDR,,
+Techcyte Trichrome Solution,Techcyte,Infectious disease cytopathology,Infectious diseases,Human Fecal Trichrome,,Unknown,"Classification, Detection",Cytopathology,,,General IVD,IVDD,,
+Ummon AutoReader,Ummon HealthTech,Gynecologic cytopathology,Cervical cancer,IHC,"p16, KI-67",Smear(s),Detection,Cytopathology,,,General IVD,IVDD,,
+"PR APP, Breast Cancer",Visiopharm,Breast pathology,Breast cancer,IHC,PR,"Biopsy(ies), Resection(s)",Scoring (IHC quantification),Histopathology,Subscription,"Hybrid,Locally on dedicated hardware, Locally virtualized, Cloud-based",Class C,IVDR,yes,
+ER-PR Quantifier clinical,VMscope GmbH,Breast pathology,Breast cancer,IHC,"ER, PR",Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,yes
+"uPath PD-L1 (SP263) image analysis, NSCLC",Roche,Pulmonary pathology,Lung cancer,IHC,PD-L1,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,
+HER2 Quantifier clinical,VMscope GmbH,Breast pathology,Breast cancer,IHC,HER2,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,yes
+Ki-67 Quantifier clinical,VMscope GmbH,Breast pathology,Breast cancer,IHC,KI-67,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,yes
+Automated Her2 Score from H&E - Breast Cancer,WSK Medical,Breast pathology,Breast cancer,H&E,,Unknown,"Biomarker identification, Scoring (IHC quantification)",Histopathology,,,General IVD,IVDD,,
+Automated Ki-67 Proliferation Index (IHC) - Breast Cancer,WSK Medical,Breast pathology,Breast cancer,IHC,KI-67,Unknown,Scoring (IHC quantification),Histopathology,,,General IVD,IVDD,,
+VisioCyt® Bladder,VitaDX international,Urologic cytopathology,Bladder cancer,Pap,,Voided urine,"Detection, Grading",Cytopathology,Pay-per-use,"Locally on dedicated hardware, Cloud-based",Class C,IVDR,yes,yes
